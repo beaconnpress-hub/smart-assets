@@ -16,3 +16,7 @@ body {
 a {
   text-decoration: none;
 }
+
+img {
+  display: block;
+}

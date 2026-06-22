@@ -1,16 +1,12 @@
-import type { Metadata } from "next";
-import "./globals.css";
+import type { Metadata } from 'next';
+import './globals.css';
 
 export const metadata: Metadata = {
   title: "Ay'Smart Viral-Hub",
-  description: "A starter ecosystem experience for automotive, real-estate discovery, and connected content."
+  description: 'A connected MVP for premium asset discovery, editorial storytelling, and ecosystem growth.'
 };
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en">
       <body>{children}</body>

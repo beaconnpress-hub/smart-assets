@@ -1,11 +1,13 @@
 # Ay'Smart Viral-Hub
 
-Ay'Smart Viral-Hub is a starter product experience for connecting automotive and real-estate discovery with the broader Beacon Press Hub ecosystem.
+Ay'Smart Viral-Hub is now a lightweight but complete MVP for premium asset discovery. It combines searchable asset cards for automotive and real-estate opportunities with editorial content flows that support the marketplace experience.
 
 ## What is included
-- A polished landing page for the new brand
-- A shared ecosystem section that links back to Beacon Press Hub
-- A simple starter structure ready for expansion into listings, search, and content workflows
+- A polished landing page for the Ay'Smart brand
+- Real-time search and filter experience across listings
+- Rich asset cards that link into dedicated detail pages
+- Editorial content cards that connect to deeper story pages
+- A visible connection to Beacon Press Hub as the companion ecosystem site
 
 ## Run locally
 
