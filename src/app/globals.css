@@ -20,3 +20,10 @@ a {
 img {
   display: block;
 }
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}

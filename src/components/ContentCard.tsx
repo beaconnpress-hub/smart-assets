@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import type { ContentStory } from '@/lib/mockData';
+import type { ContentStory } from '@/lib/data-store';
 
 export function ContentCard({ story }: { story: ContentStory }) {
   return (

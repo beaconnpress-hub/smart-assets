@@ -28,7 +28,7 @@ export interface ContentStory {
   highlights: string[];
 }
 
-export const assetListings: AssetListing[] = [
+export const seedAssets: AssetListing[] = [
   {
     id: 'aurora-sedan-01',
     slug: 'aurora-sedan-01',
@@ -107,14 +107,14 @@ export const assetListings: AssetListing[] = [
   }
 ];
 
-export const contentStories: ContentStory[] = [
+export const seedStories: ContentStory[] = [
   {
     id: 'story-market-brief',
     slug: 'story-market-brief',
     title: 'Why premium buyers are backing hybrid-first assets',
     summary: 'A market brief on how buyer confidence is shifting toward premium, efficient assets with clear value stories.',
     category: 'Market Brief',
-    author: 'Ay&apos;Smart Editorial',
+    author: 'Ay\'Smart Editorial',
     readTime: '4 min read',
     image: 'https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=900&q=80',
     body: [
@@ -134,7 +134,7 @@ export const contentStories: ContentStory[] = [
     image: 'https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=900&q=80',
     body: [
       'Successful launches share a rhythm: strong positioning, concise messaging, and a clear next step for the buyer.',
-      'That is why Ay&apos;Smart Viral-Hub is built as both a marketplace and a storytelling surface that can support high-intent campaigns.'
+      'That is why Ay\'Smart Viral-Hub is built as both a marketplace and a storytelling surface that can support high-intent campaigns.'
     ],
     highlights: ['Positioning', 'Urgency', 'Conversion']
   },

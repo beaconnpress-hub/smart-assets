@@ -1,7 +1,15 @@
 import Link from 'next/link';
-import type { AssetListing } from '@/lib/mockData';
+import type { AssetListing } from '@/lib/data-store';
 
-export function AssetCard({ asset }: { asset: AssetListing }) {
+export function AssetCard({
+  asset,
+  isFavorite,
+  onToggleFavorite,
+}: {
+  asset: AssetListing;
+  isFavorite: boolean;
+  onToggleFavorite: (assetId: string) => void;
+}) {
   return (
     <article className="group overflow-hidden rounded-3xl border border-white/10 bg-slate-950/70 shadow-lg shadow-slate-950/20">
       <img src={asset.image} alt={asset.title} className="h-44 w-full object-cover transition duration-500 group-hover:scale-105" />
@@ -29,9 +37,19 @@ export function AssetCard({ asset }: { asset: AssetListing }) {
           <span>{asset.location}</span>
           <span className="font-semibold text-white">{asset.price}</span>
         </div>
-        <Link href={`/assets/${asset.slug}`} className="mt-5 inline-flex items-center font-semibold text-cyan-300 transition hover:text-cyan-200">
-          View listing →
-        </Link>
+        <div className="mt-5 flex items-center justify-between gap-3">
+          <Link href={`/assets/${asset.slug}`} className="inline-flex items-center font-semibold text-cyan-300 transition hover:text-cyan-200">
+            View listing →
+          </Link>
+          <button
+            onClick={() => onToggleFavorite(asset.id)}
+            className={`rounded-full px-3 py-2 text-sm font-semibold transition ${
+              isFavorite ? 'bg-fuchsia-400/20 text-fuchsia-200' : 'bg-white/5 text-slate-300 hover:bg-white/10'
+            }`}
+          >
+            {isFavorite ? '★ Saved' : '☆ Save'}
+          </button>
+        </div>
       </div>
     </article>
   );

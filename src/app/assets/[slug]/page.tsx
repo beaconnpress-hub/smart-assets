@@ -1,10 +1,11 @@
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { assetListings } from '@/lib/mockData';
+import { getAssetBySlug } from '@/lib/data-store';
+import { LeadCaptureForm } from '@/components/LeadCaptureForm';
 
 export default async function AssetDetailPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
-  const asset = assetListings.find((item) => item.slug === slug);
+  const asset = await getAssetBySlug(slug);
 
   if (!asset) {
     notFound();
@@ -65,9 +66,7 @@ export default async function AssetDetailPage({ params }: { params: Promise<{ sl
                   ))}
                 </ul>
               </div>
-              <a href="https://github.com/beaconnpress-hub/beacon-press-hub" className="mt-8 inline-flex rounded-full bg-cyan-400 px-5 py-3 font-semibold text-slate-950 transition hover:bg-cyan-300">
-                Connect with Beacon Press Hub
-              </a>
+              <LeadCaptureForm assetId={asset.id} assetTitle={asset.title} />
             </div>
           </div>
         </div>

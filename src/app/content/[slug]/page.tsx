@@ -1,10 +1,10 @@
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { contentStories } from '@/lib/mockData';
+import { getStoryBySlug } from '@/lib/data-store';
 
 export default async function ContentDetailPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
-  const story = contentStories.find((item) => item.slug === slug);
+  const story = await getStoryBySlug(slug);
 
   if (!story) {
     notFound();
